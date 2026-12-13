@@ -106,7 +106,7 @@ export function Hero() {
         className="shell relative z-10 pb-[22vh] pt-24"
       >
         <Fade delay={0.1}>
-          <p className="mb-5 text-paper/80 md:mb-6 md:text-lg">
+          <p className="mb-5 text-accent md:mb-6 md:text-lg">
             Product engineer
           </p>
         </Fade>
@@ -117,14 +117,14 @@ export function Hero() {
           <Rise delay={0.25}> trust to build reliable</Rise>
           <Rise delay={0.35}> payment systems.</Rise>
         </h1>
-        <Fade delay={0.7} className="mt-7">
+        {/* <Fade delay={0.7} className="mt-7">
           <button
             onClick={() => goTo("sylar")}
             className="swipe-link text-left text-balance font-display text-[clamp(1.4rem,2.6vw,2.6rem)] font-medium text-accent"
           >
             Check out my chess engine
           </button>
-        </Fade>
+        </Fade> */}
       </motion.div>
     </section>
   );
